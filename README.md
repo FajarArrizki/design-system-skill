@@ -1,8 +1,6 @@
-<div align="center">
-
 # Design System Skill
 
-<strong>Build brand-inspired UI with real <code>DESIGN.md</code> references, preview catalogs, and extraction tools for AI agents.</strong>
+**Build brand-inspired UI with real `DESIGN.md` references, preview catalogs, and extraction tools for AI agents.**
 
 <p>
   <img src="https://img.shields.io/badge/skill-design--system-7c3aed?style=flat-square" alt="Skill Type" />
@@ -12,8 +10,6 @@
     <img src="https://img.shields.io/badge/compatible-Google%20Stitch-2563eb?style=flat-square" alt="Google Stitch" />
   </a>
 </p>
-
-</div>
 
 ---
 
